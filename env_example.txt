@@ -1,0 +1,27 @@
+# Configurações do Sistema de Apostas
+# Copie este arquivo para .env e preencha com suas credenciais
+
+# Telegram (opcional - para notificações)
+TELEGRAM_BOT_TOKEN=seu_token_aqui
+TELEGRAM_CHAT_ID=seu_chat_id_aqui
+
+# Credenciais das Casas de Apostas
+# IMPORTANTE: Configure apenas as casas que você tem conta
+
+# Bet365
+BET365_USERNAME=seu_usuario_bet365
+BET365_PASSWORD=sua_senha_bet365
+
+# Betano
+BETANO_USERNAME=seu_usuario_betano
+BETANO_PASSWORD=sua_senha_betano
+
+# Sportingbet
+SPORTINGBET_USERNAME=seu_usuario_sportingbet
+SPORTINGBET_PASSWORD=sua_senha_sportingbet
+
+# Configurações de Banca (opcional - padrões em config.py)
+# INITIAL_CAPITAL=200.0
+# MAX_BET_PERCENTAGE=0.01
+# DAILY_STOP_LOSS=0.02
+# MONTHLY_TARGET=0.10
